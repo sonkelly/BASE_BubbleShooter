@@ -1,0 +1,7 @@
+{
+  "use-global-engine-setting": false,
+  "use-default-js-engine": false,
+  "js-engine-path": "/Users/hoanguyen/Documents/HTML5/cocos-engine-2.4.13",
+  "use-default-cpp-engine": false,
+  "cpp-engine-path": "/Users/hoanguyen/Documents/HTML5/cocos-engine-2.4.13"
+}

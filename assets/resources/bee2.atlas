@@ -1,0 +1,20 @@
+
+bee2.png
+size: 175,103
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bee2
+  rotate: false
+  xy: 2, 2
+  size: 137, 99
+  orig: 137, 99
+  offset: 0, 0
+  index: -1
+bee2_cb
+  rotate: false
+  xy: 141, 52
+  size: 32, 49
+  orig: 32, 49
+  offset: 0, 0
+  index: -1

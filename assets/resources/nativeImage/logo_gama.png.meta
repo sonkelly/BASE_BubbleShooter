@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "5c67ecd2-b488-4c57-be97-31ed9b572d9c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 418,
+  "height": 516,
+  "platformSettings": {},
+  "subMetas": {
+    "logo_gama": {
+      "ver": "1.0.6",
+      "uuid": "30960da0-3c24-4911-9521-9c5584b64f38",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "5c67ecd2-b488-4c57-be97-31ed9b572d9c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 8,
+      "offsetY": 39.5,
+      "trimX": 19,
+      "trimY": 0,
+      "width": 396,
+      "height": 437,
+      "rawWidth": 418,
+      "rawHeight": 516,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

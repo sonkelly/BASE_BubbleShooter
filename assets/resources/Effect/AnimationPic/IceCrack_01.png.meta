@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "28dcbbc4-efc3-49bc-af4f-1a359c3ceaff",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 32,
+  "height": 32,
+  "platformSettings": {},
+  "subMetas": {
+    "IceCrack_01": {
+      "ver": "1.0.6",
+      "uuid": "cae97078-de1c-46ff-aa8e-f48e0f5f3f04",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "28dcbbc4-efc3-49bc-af4f-1a359c3ceaff",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -0.5,
+      "trimX": 3,
+      "trimY": 2,
+      "width": 26,
+      "height": 29,
+      "rawWidth": 32,
+      "rawHeight": 32,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

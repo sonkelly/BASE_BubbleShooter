@@ -1,0 +1,129 @@
+{
+  "version": "1.1.1",
+  "windows": {
+    "main": {
+      "main": true,
+      "url": "app://editor/index.html",
+      "windowType": "dockable",
+      "x": 0,
+      "y": 27,
+      "width": 1920,
+      "height": 968,
+      "layout": {
+        "type": "dock-h",
+        "children": [
+          {
+            "width": 424,
+            "height": 881,
+            "type": "dock-v",
+            "children": [
+              {
+                "width": 424,
+                "height": 508,
+                "type": "panel",
+                "active": 0,
+                "children": [
+                  "hierarchy"
+                ]
+              },
+              {
+                "width": 424,
+                "height": 370,
+                "type": "panel",
+                "active": 0,
+                "children": [
+                  "assets"
+                ]
+              }
+            ]
+          },
+          {
+            "width": 981,
+            "height": 881,
+            "type": "dock-v",
+            "children": [
+              {
+                "width": 981,
+                "height": 483.984375,
+                "type": "dock-h",
+                "children": [
+                  {
+                    "width": 670,
+                    "height": 483.984375,
+                    "type": "panel",
+                    "active": 0,
+                    "children": [
+                      "scene"
+                    ]
+                  },
+                  {
+                    "width": 308,
+                    "height": 483.984375,
+                    "type": "panel",
+                    "active": 0,
+                    "children": [
+                      "node-library"
+                    ]
+                  }
+                ]
+              },
+              {
+                "width": 981,
+                "height": 394,
+                "type": "panel",
+                "active": 0,
+                "children": [
+                  "console",
+                  "timeline",
+                  "game-window"
+                ]
+              }
+            ]
+          },
+          {
+            "width": 509,
+            "height": 881,
+            "type": "panel",
+            "active": 0,
+            "children": [
+              "inspector",
+              "cocos-services"
+            ]
+          }
+        ]
+      },
+      "panels": [
+        "hierarchy",
+        "assets",
+        "scene",
+        "node-library",
+        "console",
+        "timeline",
+        "game-window",
+        "inspector",
+        "cocos-services"
+      ]
+    }
+  },
+  "panels": {
+    "asset-importer": {
+      "x": 760,
+      "y": 274,
+      "width": 400,
+      "height": 428
+    },
+    "sprite-editor": {
+      "x": 710,
+      "y": 223,
+      "width": 500,
+      "height": 528
+    },
+    "project-settings": {
+      "x": 680,
+      "y": 221,
+      "width": 584,
+      "height": 554
+    }
+  },
+  "panelLabelWidth": {}
+}

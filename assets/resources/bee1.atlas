@@ -1,0 +1,20 @@
+
+bee1.png
+size: 203,86
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bee1
+  rotate: false
+  xy: 2, 2
+  size: 151, 82
+  orig: 151, 82
+  offset: 0, 0
+  index: -1
+bee1_cb
+  rotate: true
+  xy: 155, 22
+  size: 62, 46
+  orig: 62, 46
+  offset: 0, 0
+  index: -1

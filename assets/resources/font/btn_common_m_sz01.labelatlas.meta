@@ -1,0 +1,11 @@
+{
+  "ver": "1.1.2",
+  "uuid": "a62df843-d3b3-4f32-a079-6e0ec9092fef",
+  "importer": "label-atlas",
+  "itemWidth": 26,
+  "itemHeight": 50,
+  "startChar": "./0123456789:;",
+  "rawTextureUuid": "81edb666-1e89-4dbe-a470-e9bb12925b7d",
+  "fontSize": 44,
+  "subMetas": {}
+}
